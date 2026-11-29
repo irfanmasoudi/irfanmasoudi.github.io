@@ -274,12 +274,42 @@ A v = \lambda v
 (A - \lambda I_N) v = 0 .
 $$
 
-This problem has a non-null solution only if the matrix $A - \lambda I_N$ is not
-full rank, or equivalently if
+This problem always admits the trivial solution $v = 0$. A **non-zero
+eigenvector** $v \neq 0$ exists if and only if $A - \lambda I_N$ is not full
+rank, i.e. if and only if
 
 $$
 \lvert A - \lambda I_N \rvert = 0 .
 $$
+
+**Example.** Take the matrix from the plot above,
+$A = \begin{pmatrix} 1 & 2 \\ 1 & 0 \end{pmatrix}$. Then
+
+$$
+\det(A - \lambda I_2)
+= \det\begin{pmatrix} 1 - \lambda & 2 \\ 1 & -\lambda \end{pmatrix}
+= (1 - \lambda)(-\lambda) - 2
+= \lambda^2 - \lambda - 2 = 0 ,
+$$
+
+whose roots are
+
+$$
+\lambda = \frac{1 \pm \sqrt{1 + 8}}{2} = \frac{1 \pm 3}{2} = 2,\ -1 .
+$$
+
+Substituting $\lambda = 2$ back into $(A - \lambda I_2)v = 0$,
+
+$$
+(A - 2I_2)v
+= \begin{pmatrix} -1 & 2 \\ 1 & -2 \end{pmatrix}
+  \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}
+= 0 ,
+$$
+
+which gives $-v_1 + 2v_2 = 0$ and $v_1 - 2v_2 = 0$ — the same equation, so one
+variable is free. Choosing $v_2 = 1$ gives $v_1 = 2$, hence $v = (2, 1)$ (the
+vector drawn above). Doing the same with $\lambda = -1$ gives $v = (1, -1)$.
 
 #### "Eigen" properties
 
@@ -311,6 +341,13 @@ An easier way to check these properties is through the eigenvalues:
   $\lambda_i \ge 0$ for all $i$.
 
 ## Probability and statistics
+
+Probability is the measure of how likely an event is to happen (e.g., getting
+heads when tossing a coin). A **random variable** is a
+function that maps each outcome of a random experiment to a real number (e.g.,
+assigning $1$ to heads and $0$ to tails), while a **probability function**
+assigns a probability to each possible value of a random variable (e.g.,
+$P(X = 1) = 0.5$).
 
 ### Distributions
 
