@@ -36,7 +36,6 @@ testing, and the Bayesian approach).
 
 ## Reference
 
-
 - Bishop, C.M., _Pattern Recognition and Machine Learning_, 2006, Springer.
 - Montgomery, D.C., Runger, G.C., _Applied Statistics and Probability for Engineers_, 2010, John Wiley & Sons.
 
