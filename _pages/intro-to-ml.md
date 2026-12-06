@@ -410,7 +410,7 @@ $$
 #### Characterizing the distribution
 
 The quantities that characterize a random variable are the expected value and
-the variance (the first two moments):
+the variance:
 
 $$
 \mathbb{E}[X] := \sum_{i \in E} i \, P(X = i),
@@ -593,7 +593,7 @@ Limit Theorem (CLT):
 >
 > where the convergence holds in distribution.
 
-#### Empirical distributions
+#### _Empirical distributions_{: .hover-def tabindex="0" data-definition="An empirical distribution is a probability distribution built directly from observed sample data rather than a theoretical formula"}
 
 Even when samples come from different distributions, the sample mean exhibits
 the same limiting distribution, which is the empirical evidence of the CLT.
