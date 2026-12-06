@@ -1,0 +1,67 @@
+/*******************************************************************************
+ * Hover definition tooltips.
+ *
+ * Markdown usage:
+ *   *term*{: .hover-def tabindex="0" data-definition="definition text"}
+ ******************************************************************************/
+
+.hover-def {
+  position: relative;
+  font-style: normal; /* the emphasis marker only creates the inline span */
+  border-bottom: 1px dashed var(--global-theme-color);
+  cursor: help;
+
+  &::after {
+    content: attr(data-definition);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: min(20rem, 80vw);
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    background-color: var(--global-card-bg-color);
+    color: var(--global-text-color);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    font-size: 0.85rem;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: left;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.15s ease,
+      visibility 0.15s ease;
+    z-index: 1000;
+    pointer-events: none;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    bottom: calc(100% + 4px);
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: var(--global-card-bg-color);
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.15s ease,
+      visibility 0.15s ease;
+    z-index: 1001;
+    pointer-events: none;
+  }
+
+  &:hover,
+  &:focus-visible {
+    &::after,
+    &::before {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+}
