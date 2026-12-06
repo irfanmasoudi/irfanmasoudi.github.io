@@ -273,6 +273,10 @@ A v = \lambda v
 (A - \lambda I_N) v = 0 .
 $$
 
+The **rank** of a square matrix $A$ is the maximum number of linearly independent
+columns (equivalently, rows) of $A$. It has **full rank** when
+$\operatorname{rank}(A) = N$, i.e. when $A$ is invertible.
+
 This problem always admits the trivial solution $v = 0$. A **non-zero
 eigenvector** $v \neq 0$ exists if and only if $A - \lambda I_N$ is not full
 rank, i.e. if and only if
