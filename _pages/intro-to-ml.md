@@ -593,12 +593,12 @@ Limit Theorem (CLT):
 >
 > where the convergence holds in distribution.
 
-#### _Empirical distributions_{: .hover-def tabindex="0" data-definition="An empirical distribution is a probability distribution built directly from observed sample data rather than a theoretical formula"}
+#### {% hoverdef "Empirical distributions" %}An empirical distribution is a probability distribution built directly from observed sample data rather than a theoretical formula{% endhoverdef %}
 
 Even when samples come from different distributions, the sample mean exhibits
 the same limiting distribution, which is the empirical evidence of the CLT.
 
-### Confidence intervals
+### {% hoverdef "Confidence intervals" %}A confidence interval is a range of values, calculated from sample data, that is expected to contain the true value{% endhoverdef %}
 
 We need to set a level identifying whether our estimator is "good enough". The
 probability that $\bar{X} = \mathbb{E}[X]$ is zero, since the realization of the
