@@ -12,3 +12,11 @@
         the Bayesian approach.
       date: 2026-11-10
       reading_time: 15 min
+    - title: Supervised Learning
+      permalink: /notes/machine-learning/supervised-learning/
+      description: >-
+        Introduction to supervised learning: the problem setup, its learning
+        process, the representation, evaluation, and optimization components,
+        and the main dichotomies in machine learning.
+      date: 2026-11-09
+      reading_time: 8 min
