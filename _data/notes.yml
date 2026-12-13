@@ -20,3 +20,11 @@
         and the main dichotomies in machine learning.
       date: 2026-11-09
       reading_time: 8 min
+    - title: Linear Models for Regression
+      permalink: /notes/machine-learning/linear-regression/
+      description: >-
+        Linear regression: loss functions, basis functions, least squares
+        (closed form and gradient), maximum likelihood, model complexity,
+        regularization (ridge and lasso), and Bayesian linear regression.
+      date: 2026-12-13
+      reading_time: 22 min
