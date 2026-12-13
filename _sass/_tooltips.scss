@@ -1,8 +1,8 @@
 /*******************************************************************************
  * Hover definition tooltips.
  *
- * Markdown usage:
- *   *term*{: .hover-def tabindex="0" data-definition="definition text"}
+ * Markdown usage (via the hoverdef Liquid block tag):
+ *   {% hoverdef "term" %}definition text{% endhoverdef %}
  ******************************************************************************/
 
 .hover-def {
