@@ -28,3 +28,11 @@
         regularization (ridge and lasso), and Bayesian linear regression.
       date: 2026-12-13
       reading_time: 22 min
+    - title: Linear Models for Classification
+      permalink: /notes/machine-learning/linear-classification/
+      description: >-
+        Linear classification: discriminant functions, least squares
+        classification, the perceptron algorithm, logistic regression, and
+        multiclass softmax regression.
+      date: 2026-12-19
+      reading_time: 20 min
