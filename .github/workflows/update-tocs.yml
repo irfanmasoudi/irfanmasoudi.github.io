@@ -28,6 +28,13 @@ jobs:
         with:
           files: ./*.md
 
+      - name: Setup Node.js ⚙️
+        uses: actions/setup-node@v4
+      - name: Install Prettier 💾
+        # Pin to the versions used by the Prettier check so the generated TOC
+        # matches the formatting expected by CI (avoids escaping ping-pong).
+        run: npm ci
+
       - name: Updated toc on all markdown changed files
         env:
           ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
@@ -40,6 +47,9 @@ jobs:
               continue
             fi
             ./gh-md-toc --indent 2 --insert --no-backup --hide-footer $file
+            # gh-md-toc strips markdown escaping (e.g. *_config.yml*), so reformat
+            # with Prettier to keep the file consistent with the Prettier check.
+            npx prettier --write "$file"
           done
           rm gh-md-toc
 
