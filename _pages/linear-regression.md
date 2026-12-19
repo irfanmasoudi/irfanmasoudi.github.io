@@ -24,6 +24,253 @@ _styles: |
   .hypothesis-table thead th {
     font-weight: bold;
   }
+  .blr-demo {
+    --blr-ink: var(--global-text-color, #212529);
+    --blr-muted: var(--global-text-color-light, #6c757d);
+    --blr-card: var(--global-card-bg-color, #ffffff);
+    --blr-border: var(--global-divider-color, #dee2e6);
+    --blr-accent: var(--global-theme-color, #0057b8);
+    --blr-mean: #d62728;
+    --blr-band: rgba(214, 39, 40, 0.16);
+    --blr-true: #2ca02c;
+    --blr-grid: rgba(108, 117, 125, 0.2);
+    margin: 1.5rem 0 1rem;
+    padding: 1rem 1.15rem 0.9rem;
+    border: 1px solid var(--blr-border);
+    border-radius: 0.75rem;
+    background: var(--blr-card);
+    color: var(--blr-ink);
+  }
+  html[data-theme="dark"] .blr-demo {
+    --blr-mean: #ff6b6b;
+    --blr-band: rgba(255, 107, 107, 0.17);
+    --blr-true: #51cf66;
+    --blr-grid: rgba(233, 236, 239, 0.12);
+  }
+  .blr-basis {
+    margin: 0 0 0.35rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--blr-muted);
+  }
+  .blr-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 1rem;
+    margin: 0.45rem 0 0.1rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8rem;
+    color: var(--blr-muted);
+  }
+  .blr-legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+  }
+  .blr-swatch {
+    display: inline-block;
+    flex: 0 0 auto;
+  }
+  .blr-swatch--mean {
+    width: 1.25rem;
+    height: 0;
+    border-top: 3px solid var(--blr-mean);
+    border-radius: 2px;
+  }
+  .blr-swatch--band {
+    width: 1.25rem;
+    height: 0.7rem;
+    border-radius: 2px;
+    background: var(--blr-band);
+  }
+  .blr-swatch--true {
+    width: 1.25rem;
+    height: 0;
+    border-top: 2.5px solid var(--blr-true);
+    border-radius: 2px;
+  }
+  .blr-swatch--point {
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    background: var(--blr-ink);
+  }
+  .blr-chart-wrap {
+    width: 100%;
+    margin: 0.15rem 0 0.1rem;
+  }
+  .blr-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    font-family: inherit;
+  }
+  .blr-grid-line {
+    stroke: var(--blr-grid);
+    stroke-width: 1;
+  }
+  .blr-zero-line {
+    stroke: var(--blr-border);
+    stroke-width: 1.3;
+  }
+  .blr-axis-line {
+    stroke: var(--blr-muted);
+    stroke-width: 1.2;
+  }
+  .blr-tick-text {
+    fill: var(--blr-muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .blr-axis-label {
+    fill: var(--blr-ink);
+    font-size: 14px;
+    font-style: italic;
+  }
+  .blr-band-path {
+    fill: var(--blr-band);
+    stroke: none;
+  }
+  .blr-true-path {
+    fill: none;
+    stroke: var(--blr-true);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .blr-mean-path {
+    fill: none;
+    stroke: var(--blr-mean);
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .blr-point {
+    fill: var(--blr-ink);
+    stroke: var(--blr-card);
+    stroke-width: 1.6;
+  }
+  .blr-point-ring {
+    fill: none;
+    stroke: var(--blr-accent);
+    stroke-width: 2.2;
+  }
+  .blr-point-hit {
+    fill: transparent;
+  }
+  .blr-controls {
+    margin-top: 0.35rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--blr-border);
+  }
+  .blr-slider-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.3rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .blr-slider-row output {
+    min-width: 1.75rem;
+    padding: 0 0.4rem;
+    border: 1px solid var(--blr-border);
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+  }
+  .blr-slider {
+    display: block;
+    width: 100%;
+    margin: 0;
+    accent-color: var(--blr-accent);
+    cursor: pointer;
+  }
+  .blr-slider:focus-visible {
+    outline: 2px solid var(--blr-accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+  .blr-button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.65rem;
+  }
+  .blr-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 2.3rem;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid var(--blr-border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--blr-ink);
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease,
+      color 0.15s ease;
+  }
+  .blr-btn:hover {
+    border-color: var(--blr-accent);
+    color: var(--blr-accent);
+  }
+  .blr-btn:focus-visible {
+    outline: 2px solid var(--blr-accent);
+    outline-offset: 2px;
+  }
+  .blr-btn--primary {
+    border-color: var(--blr-accent);
+    background: var(--blr-accent);
+    color: var(--blr-card);
+  }
+  .blr-btn--primary:hover {
+    background: var(--blr-accent);
+    color: var(--blr-card);
+    filter: brightness(1.08);
+  }
+  .blr-btn svg {
+    width: 0.85rem;
+    height: 0.85rem;
+    flex: 0 0 auto;
+    fill: currentColor;
+  }
+  .blr-btn [hidden] {
+    display: none;
+  }
+  .blr-hint {
+    margin: 0.7rem 0 0;
+    padding-top: 0.6rem;
+    border-top: 1px dashed var(--blr-border);
+    color: var(--blr-muted);
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+  @media (max-width: 575.98px) {
+    .blr-demo {
+      padding: 0.85rem 0.8rem 0.8rem;
+    }
+    .blr-btn {
+      flex: 1 1 auto;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .blr-btn {
+      transition: none;
+    }
+  }
 ---
 
 This note covers **linear models for regression**: how a linear model is
@@ -4868,7 +5115,7 @@ P(\text{parameters} \mid \text{data}) =
 \frac{P(\text{data} \mid \text{parameters}) \, P(\text{parameters})}{P(\text{data})},
 $$
 
-or, in symbols,
+or,
 
 $$
 p(w \mid \mathcal{D}) = \frac{p(\mathcal{D} \mid w) \, P(w)}{P(\mathcal{D})},
@@ -4891,8 +5138,9 @@ is the mode of the posterior.
 ### Bayesian linear regression
 
 In the Bayesian approach the parameters are considered as drawn from some
-distribution. Assuming a Gaussian likelihood, the **conjugate prior** is also
-Gaussian:
+distribution. Assuming a Gaussian likelihood, the
+{% hoverdef "conjugate prior" %}A prior is conjugate to a likelihood when the resulting posterior belongs to the same distribution family as the prior. A Gaussian prior is conjugate to a Gaussian likelihood, so the posterior is also Gaussian.{% endhoverdef %}
+is also Gaussian:
 
 $$
 p(w) = \mathcal{N}\left(w \mid w_0, S_0\right).
@@ -4948,456 +5196,59 @@ $$
 $$
 
 As $N \to \infty$ the second term goes to zero, so the variance of the predictive
-distribution arises only from the additive noise governed by $\sigma$. The plot
-below shows the predictive mean and a $\pm 2\sigma$ band: the uncertainty is
-small near the observed points and grows away from them.
+distribution arises only from the additive noise governed by $\sigma$.
 
-```plotly
-{
-  "data": [
-    {
-      "type": "scatter",
-      "mode": "markers",
-      "x": [
-        -0.9,
-        -0.4,
-        0.3,
-        0.8
-      ],
-      "y": [
-        -0.63,
-        -0.6,
-        -0.09,
-        0.02000000000000003
-      ],
-      "name": "observed data",
-      "marker": {
-        "color": "#111111",
-        "size": 9
-      }
-    },
-    {
-      "type": "scatter",
-      "mode": "lines",
-      "x": [
-        -1.0,
-        -0.95,
-        -0.9,
-        -0.85,
-        -0.8,
-        -0.75,
-        -0.7,
-        -0.65,
-        -0.6,
-        -0.55,
-        -0.5,
-        -0.45,
-        -0.4,
-        -0.35,
-        -0.3,
-        -0.25,
-        -0.2,
-        -0.15,
-        -0.1,
-        -0.05,
-        0.0,
-        0.05,
-        0.1,
-        0.15,
-        0.2,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.45,
-        0.5,
-        0.55,
-        0.6,
-        0.65,
-        0.7,
-        0.75,
-        0.8,
-        0.85,
-        0.9,
-        0.95,
-        1.0
-      ],
-      "y": [
-        -0.8,
-        -0.7749999999999999,
-        -0.75,
-        -0.725,
-        -0.7,
-        -0.675,
-        -0.6499999999999999,
-        -0.625,
-        -0.6,
-        -0.575,
-        -0.55,
-        -0.525,
-        -0.5,
-        -0.475,
-        -0.44999999999999996,
-        -0.425,
-        -0.4,
-        -0.375,
-        -0.35,
-        -0.325,
-        -0.3,
-        -0.27499999999999997,
-        -0.25,
-        -0.22499999999999998,
-        -0.19999999999999998,
-        -0.175,
-        -0.15,
-        -0.125,
-        -0.09999999999999998,
-        -0.07499999999999998,
-        -0.04999999999999999,
-        -0.024999999999999967,
-        0.0,
-        0.025000000000000022,
-        0.04999999999999999,
-        0.07500000000000001,
-        0.10000000000000003,
-        0.125,
-        0.15000000000000002,
-        0.175,
-        0.2
-      ],
-      "name": "true function",
-      "line": {
-        "color": "#999999",
-        "width": 1.5,
-        "dash": "dash"
-      }
-    },
-    {
-      "type": "scatter",
-      "mode": "lines",
-      "x": [
-        -1.0,
-        -0.95,
-        -0.9,
-        -0.85,
-        -0.8,
-        -0.75,
-        -0.7,
-        -0.65,
-        -0.6,
-        -0.55,
-        -0.5,
-        -0.45,
-        -0.4,
-        -0.35,
-        -0.3,
-        -0.25,
-        -0.2,
-        -0.15,
-        -0.1,
-        -0.05,
-        0.0,
-        0.05,
-        0.1,
-        0.15,
-        0.2,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.45,
-        0.5,
-        0.55,
-        0.6,
-        0.65,
-        0.7,
-        0.75,
-        0.8,
-        0.85,
-        0.9,
-        0.95,
-        1.0
-      ],
-      "y": [
-        -0.7120181657066903,
-        -0.69133473637572,
-        -0.6706513070447497,
-        -0.6499678777137794,
-        -0.6292844483828091,
-        -0.6086010190518387,
-        -0.5879175897208684,
-        -0.567234160389898,
-        -0.5465507310589277,
-        -0.5258673017279575,
-        -0.5051838723969871,
-        -0.4845004430660168,
-        -0.4638170137350465,
-        -0.4431335844040762,
-        -0.4224501550731059,
-        -0.40176672574213557,
-        -0.38108329641116523,
-        -0.36039986708019495,
-        -0.3397164377492246,
-        -0.3190330084182543,
-        -0.298349579087284,
-        -0.27766614975631365,
-        -0.25698272042534337,
-        -0.23629929109437303,
-        -0.21561586176340272,
-        -0.1949324324324324,
-        -0.1742490031014621,
-        -0.1535655737704918,
-        -0.13288214443952145,
-        -0.11219871510855114,
-        -0.09151528577758083,
-        -0.0708318564466105,
-        -0.050148427115640215,
-        -0.029464997784669877,
-        -0.008781568453699595,
-        0.011901860877270742,
-        0.03258529020824108,
-        0.05326871953921136,
-        0.0739521488701817,
-        0.09463557820115198,
-        0.11531900753212232
-      ],
-      "name": "predictive mean",
-      "line": {
-        "color": "#1f77b4",
-        "width": 2
-      }
-    },
-    {
-      "type": "scatter",
-      "mode": "lines",
-      "x": [
-        -1.0,
-        -0.95,
-        -0.9,
-        -0.85,
-        -0.8,
-        -0.75,
-        -0.7,
-        -0.65,
-        -0.6,
-        -0.55,
-        -0.5,
-        -0.45,
-        -0.4,
-        -0.35,
-        -0.3,
-        -0.25,
-        -0.2,
-        -0.15,
-        -0.1,
-        -0.05,
-        0.0,
-        0.05,
-        0.1,
-        0.15,
-        0.2,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.45,
-        0.5,
-        0.55,
-        0.6,
-        0.65,
-        0.7,
-        0.75,
-        0.8,
-        0.85,
-        0.9,
-        0.95,
-        1.0
-      ],
-      "y": [
-        -1.242071957879114,
-        -1.2134338701983354,
-        -1.1851121080951863,
-        -1.1571209644970124,
-        -1.1294749304866167,
-        -1.1021886107494936,
-        -1.0752766260644204,
-        -1.0487535029616304,
-        -1.0226335511363638,
-        -0.9969307297418807,
-        -0.9716585042782355,
-        -0.9468296964152256,
-        -0.9224563297049062,
-        -0.8985494747080247,
-        -0.8751190975316631,
-        -0.8521739161031823,
-        -0.8297212686432192,
-        -0.8077669987128389,
-        -0.7863153608772621,
-        -0.7653689504509338,
-        -0.7449286599883593,
-        -0.7249936642061543,
-        -0.7055614339266293,
-        -0.6866277784968895,
-        -0.6681869150392185,
-        -0.6502315619037036,
-        -0.6327530528857434,
-        -0.6157414681841329,
-        -0.599185777732985,
-        -0.5830739924437431,
-        -0.5673933190229454,
-        -0.5521303143525462,
-        -0.537271035887765,
-        -0.5228011850935501,
-        -0.508706241556696,
-        -0.4949715860332833,
-        -0.48158261128504354,
-        -0.46852482009711155,
-        -0.45578391033626037,
-        -0.4433458472942944,
-        -0.4311969238640514
-      ],
-      "name": "\u00b12\u03c3",
-      "line": {
-        "color": "rgba(31,119,180,0.0)",
-        "width": 0
-      },
-      "showlegend": false
-    },
-    {
-      "type": "scatter",
-      "mode": "lines",
-      "x": [
-        -1.0,
-        -0.95,
-        -0.9,
-        -0.85,
-        -0.8,
-        -0.75,
-        -0.7,
-        -0.65,
-        -0.6,
-        -0.55,
-        -0.5,
-        -0.45,
-        -0.4,
-        -0.35,
-        -0.3,
-        -0.25,
-        -0.2,
-        -0.15,
-        -0.1,
-        -0.05,
-        0.0,
-        0.05,
-        0.1,
-        0.15,
-        0.2,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.45,
-        0.5,
-        0.55,
-        0.6,
-        0.65,
-        0.7,
-        0.75,
-        0.8,
-        0.85,
-        0.9,
-        0.95,
-        1.0
-      ],
-      "y": [
-        -0.18196437353426664,
-        -0.16923560255310455,
-        -0.15619050599431328,
-        -0.14281479093054628,
-        -0.12909396627900127,
-        -0.11501342735418374,
-        -0.10055855337731645,
-        -0.0857148178181657,
-        -0.07046791098149163,
-        -0.05480387371403428,
-        -0.03870924051573882,
-        -0.022171189716808037,
-        -0.005177697765186784,
-        0.012282305899872337,
-        0.03021878738545125,
-        0.048640464618911194,
-        0.06755467582088864,
-        0.08696726455244891,
-        0.10688248537881284,
-        0.12730293361442513,
-        0.1482295018137914,
-        0.169661364693527,
-        0.19159599307594255,
-        0.21402919630814338,
-        0.23695519151241298,
-        0.2603666970388387,
-        0.2842550466828191,
-        0.30861032064314936,
-        0.3334214888539421,
-        0.3586765622266409,
-        0.3843627474677837,
-        0.4104666014593253,
-        0.4369741816564846,
-        0.46387118952421036,
-        0.4911431046492968,
-        0.5187753077878248,
-        0.5467531917015257,
-        0.5750622591755343,
-        0.6036882080766237,
-        0.6326170036965983,
-        0.661834938928296
-      ],
-      "name": "\u00b12\u03c3 band",
-      "line": {
-        "color": "rgba(31,119,180,0.0)",
-        "width": 0
-      },
-      "fill": "tonexty",
-      "fillcolor": "rgba(31,119,180,0.20)"
-    }
-  ],
-  "layout": {
-    "title": {
-      "text": "Bayesian linear regression: predictive mean \u00b12\u03c3"
-    },
-    "xaxis": {
-      "title": {
-        "text": "x"
-      },
-      "range": [
-        -1,
-        1
-      ],
-      "zeroline": false
-    },
-    "yaxis": {
-      "title": {
-        "text": "t"
-      }
-    },
-    "legend": {
-      "orientation": "h",
-      "x": 0.5,
-      "xanchor": "center",
-      "y": -0.22,
-      "yanchor": "top"
-    },
-    "hovermode": "closest",
-    "margin": {
-      "l": 50,
-      "r": 30,
-      "t": 50,
-      "b": 80
-    },
-    "height": 420
-  }
-}
-```
+In the interactive demo below the true function is sinusoidal,
+$f(x) = \sin(2\pi x)$, and the observations are noisy samples from it. The model
+assumes a simple **cubic polynomial basis** in the centered variable $u = 2x - 1$
+
+$$
+\varphi(x) = \bigl(1,\; u,\; u^2,\; u^3\bigr)^\top,
+\qquad u = 2x - 1,
+$$
+
+together with the prior $w \sim \mathcal{N}(0, 0.6^2 I)$ and observation noise
+$\sigma = 0.25$. Start at $N = 0$ to see the prior predictive distribution, then
+drag the slider or press **Play** to add observations one at a time. The band is
+the 95% posterior predictive interval ($\pm 2\sigma_N(x)$): it narrows as data
+arrive, stays wider where no data have been seen, and never shrinks below the
+observation-noise floor $\pm 2\sigma$. The cubic mean can follow the overall wave
+shape, though it still smooths out some of the sinusoid's amplitude.
+
+<div class="blr-demo" data-blr-demo data-initial-n="4">
+  <p class="blr-basis">Model: cubic polynomial basis, $\varphi(x) = (1,\,u,\,u^2,\,u^3)^\top$, $u = 2x-1$</p>
+  <ul class="blr-legend" aria-label="Legend">
+    <li><span class="blr-swatch blr-swatch--mean" aria-hidden="true"></span>Predictive mean</li>
+    <li><span class="blr-swatch blr-swatch--band" aria-hidden="true"></span>95% predictive interval</li>
+    <li><span class="blr-swatch blr-swatch--true" aria-hidden="true"></span>True function sin(2πx)</li>
+    <li><span class="blr-swatch blr-swatch--point" aria-hidden="true"></span>Observed data</li>
+  </ul>
+  <div class="blr-chart-wrap">
+    <svg class="blr-chart" data-blr-chart viewBox="0 0 760 420" role="img" aria-labelledby="blr-chart-title blr-chart-desc">
+      <title id="blr-chart-title">Bayesian linear regression predictive distribution</title>
+      <desc id="blr-chart-desc" data-blr-desc>Posterior predictive mean and 95% interval with four observed data points.</desc>
+    </svg>
+  </div>
+  <div class="blr-controls">
+    <div class="blr-slider-row">
+      <label for="blr-points">Observed data points</label>
+      <output for="blr-points" data-blr-count>4</output>
+    </div>
+    <input class="blr-slider" id="blr-points" data-blr-slider type="range" min="0" max="16" step="1" value="4">
+    <div class="blr-button-row">
+      <button class="blr-btn blr-btn--primary" type="button" data-blr-play aria-pressed="false">
+        <svg data-blr-icon-play viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 2.5v11l9-5.5-9-5.5Z"/></svg>
+        <svg data-blr-icon-pause viewBox="0 0 16 16" aria-hidden="true" focusable="false" hidden><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>
+        <span data-blr-play-label>Play</span>
+      </button>
+      <button class="blr-btn" type="button" data-blr-reset>Reset to prior</button>
+      <button class="blr-btn" type="button" data-blr-new>New data set</button>
+    </div>
+  </div>
+  <p class="blr-hint" data-blr-hint>The newest observation is highlighted with a ring. Notice how the interval narrows as data arrive and the cubic mean bends to follow the sinusoid. It never shrinks below the noise floor.</p>
+</div>
+
+<script defer src="{{ '/assets/js/bayesian-linear-regression.js' | relative_url | bust_file_cache }}"></script>
 
 ### Modeling challenges
 
