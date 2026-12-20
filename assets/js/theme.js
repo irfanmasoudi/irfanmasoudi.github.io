@@ -181,6 +181,21 @@ let setEchartsTheme = (theme) => {
   });
 };
 
+let resolvePlotlyThemeTokens = (value, fgColor) => {
+  if (typeof value === "string") {
+    return value.split("__FG__").join(fgColor);
+  }
+  if (Array.isArray(value)) {
+    return value.map((item) => resolvePlotlyThemeTokens(item, fgColor));
+  }
+  if (value && typeof value === "object") {
+    Object.keys(value).forEach((key) => {
+      value[key] = resolvePlotlyThemeTokens(value[key], fgColor);
+    });
+  }
+  return value;
+};
+
 let setPlotlyTheme = (theme) => {
   document.querySelectorAll(".js-plotly-plot").forEach((elem) => {
     // Get the code block content from previous element, since it is the plotly code itself as defined in Markdown, but it is hidden
@@ -218,7 +233,10 @@ let setPlotlyTheme = (theme) => {
       }
     }
 
-    Plotly.relayout(elem, jsonData.layout);
+    const fgColor = theme === "dark" ? "#f2f5fa" : "#111111";
+    jsonData.data = resolvePlotlyThemeTokens(jsonData.data, fgColor);
+    jsonData.layout = resolvePlotlyThemeTokens(jsonData.layout, fgColor);
+    Plotly.react(elem, jsonData.data, jsonData.layout);
   });
 };
 
