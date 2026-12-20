@@ -36,3 +36,11 @@
         multiclass softmax regression.
       date: 2026-12-19
       reading_time: 20 min
+    - title: Bias-Variance and Model Selection
+      permalink: /notes/machine-learning/bias-variance-model-selection/
+      description: >-
+        No free lunch theorems, the bias-variance tradeoff, model selection
+        (feature selection, regularization, PCA), and model ensembles such as
+        bagging and boosting.
+      date: 2026-12-20
+      reading_time: 18 min
