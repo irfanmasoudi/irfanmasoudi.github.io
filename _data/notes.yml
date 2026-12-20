@@ -44,3 +44,11 @@
         bagging and boosting.
       date: 2026-12-20
       reading_time: 18 min
+    - title: PAC Learning and VC Dimension
+      permalink: /notes/machine-learning/pac-learning-vc-dimension/
+      description: >-
+        Probably approximately correct (PAC) learning, generalization bounds,
+        sample complexity, the VC dimension, shattering, and structural risk
+        minimization.
+      date: 2026-12-20
+      reading_time: 16 min
