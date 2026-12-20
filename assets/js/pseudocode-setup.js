@@ -27,7 +27,7 @@ document.addEventListener("readystatechange", () => {
       parent.appendChild(pseudoCodeElement);
       parent.removeChild(elem.parentElement);
       /* embed the visualization in the container */
-      pseudocode.renderElement(pseudoCodeElement);
+      pseudocode.renderElement(pseudoCodeElement, { lineNumber: true });
     });
   }
 });

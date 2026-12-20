@@ -1,4 +1,21 @@
 let plotlyTheme = determineComputedTheme();
+
+/* Replace color tokens (e.g. "__FG__") with the current theme's foreground color */
+function resolveThemeTokens(value, fgColor) {
+  if (typeof value === "string") {
+    return value.split("__FG__").join(fgColor);
+  }
+  if (Array.isArray(value)) {
+    return value.map((item) => resolveThemeTokens(item, fgColor));
+  }
+  if (value && typeof value === "object") {
+    Object.keys(value).forEach((key) => {
+      value[key] = resolveThemeTokens(value[key], fgColor);
+    });
+  }
+  return value;
+}
+
 /* Create plotly chart as another node and hide the code block, appending the plotly node after it
        this is done to enable retrieving the code again when changing theme between light/dark */
 document.addEventListener("readystatechange", () => {
@@ -45,6 +62,10 @@ document.addEventListener("readystatechange", () => {
           jsonData.layout = { template: plotlyLightLayout };
         }
       }
+
+      const fgColor = plotlyTheme === "dark" ? "#f2f5fa" : "#111111";
+      jsonData.data = resolveThemeTokens(jsonData.data, fgColor);
+      jsonData.layout = resolveThemeTokens(jsonData.layout, fgColor);
 
       Plotly.react(chartElement, jsonData.data, jsonData.layout);
     });
