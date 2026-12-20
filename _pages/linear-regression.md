@@ -553,7 +553,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       "k": [
         2
       ],
-      "color": "rgb(140, 208, 140)",
+      "color": "#6fcf8f",
       "opacity": 0.21,
       "flatshading": true,
       "lighting": {
@@ -588,7 +588,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         0
       ],
       "line": {
-        "color": "rgb(52, 168, 74)",
+        "color": "#4caf70",
         "width": 3,
         "dash": "dash"
       },
@@ -611,7 +611,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         0
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -633,7 +633,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         0
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -655,7 +655,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         0
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -677,7 +677,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         0
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -699,7 +699,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -721,7 +721,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -743,7 +743,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -765,7 +765,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -787,7 +787,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -809,7 +809,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -831,7 +831,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -853,7 +853,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         5
       ],
       "line": {
-        "color": "#5f5f5f",
+        "color": "#8a8a8a",
         "width": 2.5
       },
       "hoverinfo": "skip",
@@ -875,7 +875,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         2
       ],
       "line": {
-        "color": "rgb(26, 26, 170)",
+        "color": "#4f7cff",
         "width": 6
       },
       "text": [
@@ -886,7 +886,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       "textfont": {
         "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
         "size": 24,
-        "color": "#111"
+        "color": "__FG__"
       },
       "hoverinfo": "skip",
       "showlegend": false
@@ -905,7 +905,7 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       ],
       "marker": {
         "size": 6,
-        "color": "#111111",
+        "color": "__FG__",
         "line": {
           "width": 0
         }
@@ -929,11 +929,11 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
         2
       ],
       "line": {
-        "color": "rgb(176, 30, 34)",
+        "color": "#e05252",
         "width": 4.5,
         "dash": "dash"
       },
-      "hovertemplate": "t \u2212 t\u0302<extra></extra>",
+      "hovertemplate": "t − t̂<extra></extra>",
       "showlegend": false
     },
     {
@@ -950,22 +950,22 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       ],
       "marker": {
         "size": 8,
-        "color": "rgb(193, 18, 30)",
+        "color": "#e03c3c",
         "line": {
-          "color": "#7a0b12",
+          "color": "#b83232",
           "width": 1
         }
       },
       "text": [
-        "t\u0302"
+        "t̂"
       ],
       "textposition": "top right",
       "textfont": {
         "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
         "size": 26,
-        "color": "#111"
+        "color": "__FG__"
       },
-      "hovertemplate": "t\u0302 = (3.5, 1, 3.5)<extra></extra>",
+      "hovertemplate": "t̂ = (3.5, 1, 3.5)<extra></extra>",
       "showlegend": false
     },
     {
@@ -982,18 +982,18 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       ],
       "marker": {
         "size": 6.5,
-        "color": "#111111"
+        "color": "__FG__"
       },
       "text": [
-        "x\u2081"
+        "x₁"
       ],
       "textposition": "middle left",
       "textfont": {
         "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
         "size": 24,
-        "color": "#111"
+        "color": "__FG__"
       },
-      "hovertemplate": "x\u2081 = (1, 1, 1)<extra></extra>",
+      "hovertemplate": "x₁ = (1, 1, 1)<extra></extra>",
       "showlegend": false
     },
     {
@@ -1010,18 +1010,18 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       ],
       "marker": {
         "size": 6.5,
-        "color": "#111111"
+        "color": "__FG__"
       },
       "text": [
-        "x\u2082"
+        "x₂"
       ],
       "textposition": "bottom center",
       "textfont": {
         "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
         "size": 24,
-        "color": "#111"
+        "color": "__FG__"
       },
-      "hovertemplate": "x\u2082 = (2, -2, 2)<extra></extra>",
+      "hovertemplate": "x₂ = (2, -2, 2)<extra></extra>",
       "showlegend": false
     }
   ],
@@ -1032,15 +1032,15 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
       "t": 0,
       "b": 0
     },
-    "paper_bgcolor": "#ffffff",
+    "paper_bgcolor": "rgba(0,0,0,0)",
     "showlegend": false,
     "height": 520,
     "font": {
       "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
-      "color": "#1a1a1a"
+      "color": "__FG__"
     },
     "scene": {
-      "bgcolor": "#ffffff",
+      "bgcolor": "rgba(0,0,0,0)",
       "aspectmode": "manual",
       "aspectratio": {
         "x": 1,
@@ -1078,28 +1078,28 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
           4
         ],
         "title": {
-          "text": "x\u2081",
+          "text": "x₁",
           "font": {
             "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
             "size": 25,
-            "color": "#1a1a1a"
+            "color": "__FG__"
           }
         },
         "tickfont": {
           "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
           "size": 16,
-          "color": "#2b2b2b"
+          "color": "__FG__"
         },
-        "gridcolor": "#d8d8d8",
+        "gridcolor": "rgba(128,128,128,0.35)",
         "gridwidth": 1.4,
         "zeroline": false,
         "showbackground": false,
         "showline": true,
-        "linecolor": "#5f5f5f",
+        "linecolor": "#8a8a8a",
         "linewidth": 2,
         "ticks": "outside",
         "ticklen": 4,
-        "tickcolor": "#6b6b6b",
+        "tickcolor": "#8a8a8a",
         "tickangle": 0,
         "showspikes": false
       },
@@ -1114,23 +1114,23 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
           5
         ],
         "title": {
-          "text": "x\u2082"
+          "text": "x₂"
         },
         "tickfont": {
           "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
           "size": 16,
-          "color": "#2b2b2b"
+          "color": "__FG__"
         },
-        "gridcolor": "#d8d8d8",
+        "gridcolor": "rgba(128,128,128,0.35)",
         "gridwidth": 1.4,
         "zeroline": false,
         "showbackground": false,
         "showline": true,
-        "linecolor": "#5f5f5f",
+        "linecolor": "#8a8a8a",
         "linewidth": 2,
         "ticks": "outside",
         "ticklen": 4,
-        "tickcolor": "#6b6b6b",
+        "tickcolor": "#8a8a8a",
         "tickangle": 0,
         "showspikes": false
       },
@@ -1144,28 +1144,28 @@ least-squares prediction is its projection $\hat{t}$ onto $S$.
           4
         ],
         "title": {
-          "text": "x\u2083",
+          "text": "x₃",
           "font": {
             "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
             "size": 25,
-            "color": "#1a1a1a"
+            "color": "__FG__"
           }
         },
         "tickfont": {
           "family": "\"KaTeX_Main\", \"Latin Modern Roman\", \"CMU Serif\", STIX Two Text, Georgia, serif",
           "size": 16,
-          "color": "#2b2b2b"
+          "color": "__FG__"
         },
-        "gridcolor": "#d8d8d8",
+        "gridcolor": "rgba(128,128,128,0.35)",
         "gridwidth": 1.4,
         "zeroline": false,
         "showbackground": false,
         "showline": true,
-        "linecolor": "#5f5f5f",
+        "linecolor": "#8a8a8a",
         "linewidth": 2,
         "ticks": "outside",
         "ticklen": 4,
-        "tickcolor": "#6b6b6b",
+        "tickcolor": "#8a8a8a",
         "tickangle": 0,
         "showspikes": false
       },
@@ -1342,7 +1342,7 @@ interpolates the noise.
       ],
       "name": "training data",
       "marker": {
-        "color": "#111111",
+        "color": "__FG__",
         "size": 9
       }
     },
@@ -1457,7 +1457,7 @@ interpolates the noise.
       ],
       "name": "true function",
       "line": {
-        "color": "#999999",
+        "color": "#8a8a8a",
         "width": 1.5,
         "dash": "dash"
       }
@@ -1950,7 +1950,7 @@ an otherwise over-fitted high-degree polynomial.
       ],
       "name": "training data",
       "marker": {
-        "color": "#111111",
+        "color": "__FG__",
         "size": 9
       }
     },
@@ -2063,7 +2063,7 @@ an otherwise over-fitted high-degree polynomial.
         1.499408534160466,
         -0.23627238180779386
       ],
-      "name": "\u03bb = 0",
+      "name": "λ = 0",
       "line": {
         "color": "#d62728",
         "width": 2
@@ -2178,7 +2178,7 @@ an otherwise over-fitted high-degree polynomial.
         -0.4688309976915821,
         -0.1726350529588504
       ],
-      "name": "\u03bb = 1e-2",
+      "name": "λ = 1e-2",
       "line": {
         "color": "#ff7f0e",
         "width": 2
@@ -2293,7 +2293,7 @@ an otherwise over-fitted high-degree polynomial.
         -0.6154118394637433,
         -0.5021109560544
       ],
-      "name": "\u03bb = 3e-1",
+      "name": "λ = 3e-1",
       "line": {
         "color": "#1f77b4",
         "width": 2
@@ -3045,7 +3045,7 @@ The strength of regularization is controlled by $\lambda$:
       ],
       "hoverinfo": "skip",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -3378,7 +3378,7 @@ The strength of regularization is controlled by $\lambda$:
       ],
       "hoverinfo": "skip",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -3711,7 +3711,7 @@ The strength of regularization is controlled by $\lambda$:
       ],
       "hoverinfo": "skip",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -3725,7 +3725,7 @@ The strength of regularization is controlled by $\lambda$:
         1.9
       ],
       "marker": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "size": 8
       },
       "hoverinfo": "skip"
@@ -3740,7 +3740,7 @@ The strength of regularization is controlled by $\lambda$:
         1.0417756013792725
       ],
       "marker": {
-        "color": "#111111",
+        "color": "__FG__",
         "size": 9
       },
       "hoverinfo": "skip"
@@ -4103,7 +4103,7 @@ The strength of regularization is controlled by $\lambda$:
       "xaxis": "x2",
       "yaxis": "y2",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -4438,7 +4438,7 @@ The strength of regularization is controlled by $\lambda$:
       "xaxis": "x2",
       "yaxis": "y2",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -4773,7 +4773,7 @@ The strength of regularization is controlled by $\lambda$:
       "xaxis": "x2",
       "yaxis": "y2",
       "line": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "width": 2
       }
     },
@@ -4787,7 +4787,7 @@ The strength of regularization is controlled by $\lambda$:
         1.9
       ],
       "marker": {
-        "color": "#1f3fbf",
+        "color": "#4f7cff",
         "size": 8
       },
       "hoverinfo": "skip",
@@ -4804,7 +4804,7 @@ The strength of regularization is controlled by $\lambda$:
         1.2291796067500629
       ],
       "marker": {
-        "color": "#111111",
+        "color": "__FG__",
         "size": 9
       },
       "hoverinfo": "skip",
@@ -4820,8 +4820,8 @@ The strength of regularization is controlled by $\lambda$:
       "b": 24
     },
     "height": 470,
-    "paper_bgcolor": "white",
-    "plot_bgcolor": "white",
+    "paper_bgcolor": "rgba(0,0,0,0)",
+    "plot_bgcolor": "rgba(0,0,0,0)",
     "showlegend": false,
     "xaxis": {
       "range": [
@@ -4903,7 +4903,7 @@ The strength of regularization is controlled by $\lambda$:
         "x1": 0,
         "y1": 0,
         "line": {
-          "color": "#333333",
+          "color": "__FG__",
           "width": 1.6
         }
       },
@@ -4916,7 +4916,7 @@ The strength of regularization is controlled by $\lambda$:
         "x1": 0,
         "y1": 0,
         "line": {
-          "color": "#333333",
+          "color": "__FG__",
           "width": 1.6
         }
       }
@@ -4935,7 +4935,7 @@ The strength of regularization is controlled by $\lambda$:
         "arrowhead": 2,
         "arrowsize": 1,
         "arrowwidth": 1.6,
-        "arrowcolor": "#333333",
+        "arrowcolor": "__FG__",
         "text": ""
       },
       {
@@ -4951,7 +4951,7 @@ The strength of regularization is controlled by $\lambda$:
         "arrowhead": 2,
         "arrowsize": 1,
         "arrowwidth": 1.6,
-        "arrowcolor": "#333333",
+        "arrowcolor": "__FG__",
         "text": ""
       },
       {
@@ -4967,7 +4967,7 @@ The strength of regularization is controlled by $\lambda$:
         "arrowhead": 2,
         "arrowsize": 1,
         "arrowwidth": 1.6,
-        "arrowcolor": "#333333",
+        "arrowcolor": "__FG__",
         "text": ""
       },
       {
@@ -4983,7 +4983,7 @@ The strength of regularization is controlled by $\lambda$:
         "arrowhead": 2,
         "arrowsize": 1,
         "arrowwidth": 1.6,
-        "arrowcolor": "#333333",
+        "arrowcolor": "__FG__",
         "text": ""
       },
       {
@@ -4991,11 +4991,11 @@ The strength of regularization is controlled by $\lambda$:
         "y": -0.32,
         "xref": "x",
         "yref": "y",
-        "text": "w\u2081",
+        "text": "w₁",
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5003,11 +5003,11 @@ The strength of regularization is controlled by $\lambda$:
         "y": 2.45,
         "xref": "x",
         "yref": "y",
-        "text": "w\u2082",
+        "text": "w₂",
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5015,11 +5015,11 @@ The strength of regularization is controlled by $\lambda$:
         "y": -0.32,
         "xref": "x2",
         "yref": "y2",
-        "text": "w\u2081",
+        "text": "w₁",
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5027,11 +5027,11 @@ The strength of regularization is controlled by $\lambda$:
         "y": 2.45,
         "xref": "x2",
         "yref": "y2",
-        "text": "w\u2082",
+        "text": "w₂",
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5043,7 +5043,7 @@ The strength of regularization is controlled by $\lambda$:
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5055,7 +5055,7 @@ The strength of regularization is controlled by $\lambda$:
         "showarrow": false,
         "font": {
           "size": 20,
-          "color": "#111"
+          "color": "__FG__"
         }
       },
       {
@@ -5067,7 +5067,7 @@ The strength of regularization is controlled by $\lambda$:
         "showarrow": false,
         "font": {
           "size": 18,
-          "color": "#111",
+          "color": "__FG__",
           "family": "serif"
         }
       },
@@ -5080,7 +5080,7 @@ The strength of regularization is controlled by $\lambda$:
         "showarrow": false,
         "font": {
           "size": 18,
-          "color": "#111",
+          "color": "__FG__",
           "family": "serif"
         }
       }
