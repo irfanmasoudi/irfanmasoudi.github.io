@@ -76,15 +76,15 @@ the samples can still make mistakes on unseen instances.
 
 ### How likely is the learner to pick a bad hypothesis?
 
-**Theorem.** If the hypothesis space $H$ is finite and $D$ is a sequence of
-$N \ge 1$ independent random examples of some target concept $c$, then for any
-$0 \le \epsilon \le 1$, the probability that $VS_{H,D}$ contains a hypothesis
-with true error at least $\epsilon$ is at most $\lvert H\rvert{}e^{-\epsilon N}$:
-
-$$
-\Pr\left(\exists h \in H : L_{\text{train}}(h) = 0 \land L_{\text{true}}(h) \ge \epsilon\right)
-\le \lvert H\rvert{}e^{-\epsilon N}.
-$$
+> **Theorem (Version-space error bound).** If the hypothesis space $H$ is finite and $D$ is a sequence of
+> $N \ge 1$ independent random examples of some target concept $c$, then for any
+> $0 \le \epsilon \le 1$, the probability that $VS_{H,D}$ contains a hypothesis
+> with true error at least $\epsilon$ is at most $\lvert H\rvert{}e^{-\epsilon N}$:
+>
+> $$
+> \Pr\left(\exists h \in H : L_{\text{train}}(h) = 0 \land L_{\text{true}}(h) \ge \epsilon\right)
+> \le \lvert H\rvert{}e^{-\epsilon N}.
+> $$
 
 **Proof sketch.** Let
 $H_{\text{bad}} = \{h\in H : L_{\text{true}}(h)\ge\epsilon\}$. For each
@@ -185,23 +185,23 @@ that $X$ has length $n$; in the efficient definition below, $M$ is the number
 of attributes/features and $\text{size}(c)$ is the representation size of the
 target concept.)
 
-**Definition.** $C$ is **PAC-learnable** if there exists an algorithm $L$ such
-that for every $f\in C$, for any distribution $P$, for any $\epsilon$ such that
-$0<\epsilon<1/2$, and any $\delta$ such that $0<\delta<1/2$, algorithm $L$,
-with probability at least $1-\delta$, outputs a concept $h$ such that
+> **Definition (PAC-learnable).** $C$ is **PAC-learnable** if there exists an algorithm $L$ such
+> that for every $f\in C$, for any distribution $P$, for any $\epsilon$ such that
+> $0<\epsilon<1/2$, and any $\delta$ such that $0<\delta<1/2$, algorithm $L$,
+> with probability at least $1-\delta$, outputs a concept $h$ such that
+>
+> $$
+> L_{\text{true}}(h) \le \epsilon
+> $$
+>
+> using a number of samples that is polynomial in $1/\epsilon$ and $1/\delta$.
 
-$$
-L_{\text{true}}(h) \le \epsilon
-$$
-
-using a number of samples that is polynomial in $1/\epsilon$ and $1/\delta$.
-
-**Definition.** $C$ is **efficiently PAC-learnable** by $L$ using $H$ if and
-only if for all $c\in C$, distributions $P$ over $X$, $\epsilon$ such that
-$0<\epsilon<1/2$, and $\delta$ such that $0<\delta<1/2$, learner $L$ will with
-probability at least $1-\delta$ output a hypothesis $h\in H$ such that
-$L_{\text{true}}(h)\le\epsilon$, in time that is polynomial in $1/\epsilon$,
-$1/\delta$, $M$, and the size of $c$.
+> **Definition (Efficiently PAC-learnable).** $C$ is **efficiently PAC-learnable** by $L$ using $H$ if and
+> only if for all $c\in C$, distributions $P$ over $X$, $\epsilon$ such that
+> $0<\epsilon<1/2$, and $\delta$ such that $0<\delta<1/2$, learner $L$ will with
+> probability at least $1-\delta$ output a hypothesis $h\in H$ such that
+> $L_{\text{true}}(h)\le\epsilon$, in time that is polynomial in $1/\epsilon$,
+> $1/\delta$, $M$, and the size of $c$.
 
 The two qualifiers give PAC its name:
 
@@ -226,13 +226,13 @@ $$
 \Pr\left(\mathbb{E}[X] - \bar{X} > \epsilon\right) \le e^{-2N\epsilon^2}.
 $$
 
-**Theorem.** Let $H$ be a finite hypothesis space and $D$ a data set with $N$
-i.i.d. samples, with $0<\epsilon<1$. For every $h\in H$:
-
-$$
-\Pr\left(\exists h\in H : L_{\text{true}}(h) - L_{\text{train}}(h) > \epsilon\right)
-\le \lvert H\rvert{}e^{-2N\epsilon^2}.
-$$
+> **Theorem (Agnostic generalization bound).** Let $H$ be a finite hypothesis space and $D$ a data set with $N$
+> i.i.d. samples, with $0<\epsilon<1$. For every $h\in H$:
+>
+> $$
+> \Pr\left(\exists h\in H : L_{\text{true}}(h) - L_{\text{train}}(h) > \epsilon\right)
+> \le \lvert H\rvert{}e^{-2N\epsilon^2}.
+> $$
 
 **Proof idea.** For a fixed $h$, the loss indicators are i.i.d. Bernoulli
 random variables with mean $L_{\text{true}}(h)$; their empirical average over
@@ -332,17 +332,17 @@ label points.
 
 ### Shattering and VC dimension
 
-**Definition (Dichotomy).** A **dichotomy** of a set $S$ is a partition of $S$
-into two disjoint subsets.
+> **Definition (Dichotomy).** A **dichotomy** of a set $S$ is a partition of $S$
+> into two disjoint subsets.
 
-**Definition (Shattering).** A set of instances $S$ is **shattered** by
-hypothesis space $H$ if and only if for every dichotomy of $S$ there exists some
-hypothesis in $H$ consistent with this dichotomy.
+> **Definition (Shattering).** A set of instances $S$ is **shattered** by
+> hypothesis space $H$ if and only if for every dichotomy of $S$ there exists some
+> hypothesis in $H$ consistent with this dichotomy.
 
-**Definition (VC dimension).** The **Vapnik–Chervonenkis dimension** $VC(H)$ of
-hypothesis space $H$ defined over instance space $X$ is the size of the largest
-finite subset of $X$ shattered by $H$. If arbitrarily large finite sets of $X$
-can be shattered by $H$, then $VC(H)\equiv\infty$.
+> **Definition (VC dimension).** The **Vapnik–Chervonenkis dimension** $VC(H)$ of
+> hypothesis space $H$ defined over instance space $X$ is the size of the largest
+> finite subset of $X$ shattered by $H$. If arbitrarily large finite sets of $X$
+> can be shattered by $H$, then $VC(H)\equiv\infty$.
 
 Equivalently, if $VC(H)=d$, there is a set of $d$ points that can be labeled in
 all $2^d$ possible ways by hypotheses in $H$, but no set of $d+1$ points has
@@ -462,19 +462,19 @@ model class.
 
 ### VC dimension properties
 
-**Theorem.** The VC dimension of a finite hypothesis space $\lvert H\rvert<\infty$ is
-bounded from above:
-
-$$
-VC(H) \le \log_2(\lvert H\rvert).
-$$
+> **Theorem (VC bound for finite hypothesis spaces).** The VC dimension of a finite hypothesis space $\lvert H\rvert<\infty$ is
+> bounded from above:
+>
+> $$
+> VC(H) \le \log_2(\lvert H\rvert).
+> $$
 
 **Proof.** If $VC(H)=d$, then there exists a shattered set of size $d$, which
 has $2^d$ possible labelings. Each labeling must be realized by at least one
 hypothesis in $H$, so $\lvert H\rvert\ge 2^d$. Taking logarithms gives
 $d\le\log_2(\lvert H\rvert)$.
 
-**Theorem.** A concept class $C$ with $VC(C)=\infty$ is not PAC-learnable.
+> **Theorem (Infinite VC dimension).** A concept class $C$ with $VC(C)=\infty$ is not PAC-learnable.
 
 Intuitively, if $C$ can shatter arbitrarily large finite sets, then for any
 finite training sample there exist concepts in $C$ that agree with any desired
