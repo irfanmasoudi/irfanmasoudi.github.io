@@ -607,7 +607,7 @@ for most of the variance. Conceptually:
    data set onto these lines.
 
 ```plotly
-{"data":[{"type":"scatter","mode":"lines","x":[0.4389,0.5131,null,0.8207,1.3963,null,-0.9874,-0.8955,null,-2.4029,-2.5739,null,0.5186,0.1245,null,-1.321,-1.6061,null,0.6483,0.8656,null,-0.9133,-0.8738,null,-0.6913,-0.249,null,1.6337,1.7309,null,1.1178,1.2529,null,1.6704,1.3016,null,0.0693,-0.0586,null,2.3483,1.7718,null,-2.2213,-2.0611,null,1.412,1.4461,null,-0.3144,-0.4101,null,-1.8265,-1.6748,null],"y":[0.4569,0.3473,null,1.7955,0.945,null,-0.4703,-0.6061,null,-1.9948,-1.7421,null,-0.4981,0.0843,null,-1.5083,-1.087,null,0.9069,0.5858,null,-0.533,-0.5914,null,0.485,-0.1685,null,1.3151,1.1715,null,1.0477,0.848,null,0.3361,0.8809,null,-0.2286,-0.0396,null,0.3473,1.1992,null,-1.1583,-1.395,null,1.0292,0.9787,null,-0.419,-0.2776,null,-0.9094,-1.1335,null],"xaxis":"x","yaxis":"y","line":{"color":"rgba(128,128,128,0.45)","width":1.0,"dash":"dot"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4389,0.8207,-0.9874,-2.4029,0.5186,-1.321,0.6483,-0.9133,-0.6913,1.6337,1.1178,1.6704,0.0693,2.3483,-2.2213,1.412,-0.3144,-1.8265],"y":[0.4569,1.7955,-0.4703,-1.9948,-0.4981,-1.5083,0.9069,-0.533,0.485,1.3151,1.0477,0.3361,-0.2286,0.3473,-1.1583,1.0292,-0.419,-0.9094],"xaxis":"x","yaxis":"y","marker":{"size":8,"color":"#1f4ed8","symbol":"circle-open","line":{"width":1.8,"color":"#1f4ed8"}},"name":"original data","hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[-1.9876,1.9876],"y":[-1.3452,1.3452],"xaxis":"x","yaxis":"y","line":{"color":"#2ca02c","width":3.0},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.9529,-0.9529],"y":[-1.4079,1.4079],"xaxis":"x","yaxis":"y","line":{"color":"#2ca02c","width":2.0,"dash":"dash"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.4389,0.5131,null,0.8207,1.3963,null,-0.9874,-0.8955,null,-2.4029,-2.5739,null,0.5186,0.1245,null,-1.321,-1.6061,null,0.6483,0.8656,null,-0.9133,-0.8738,null,-0.6913,-0.249,null,1.6337,1.7309,null,1.1178,1.2529,null,1.6704,1.3016,null,0.0693,-0.0586,null,2.3483,1.7718,null,-2.2213,-2.0611,null,1.412,1.4461,null,-0.3144,-0.4101,null,-1.8265,-1.6748,null],"y":[0.4569,0.3473,null,1.7955,0.945,null,-0.4703,-0.6061,null,-1.9948,-1.7421,null,-0.4981,0.0843,null,-1.5083,-1.087,null,0.9069,0.5858,null,-0.533,-0.5914,null,0.485,-0.1685,null,1.3151,1.1715,null,1.0477,0.848,null,0.3361,0.8809,null,-0.2286,-0.0396,null,0.3473,1.1992,null,-1.1583,-1.395,null,1.0292,0.9787,null,-0.419,-0.2776,null,-0.9094,-1.1335,null],"xaxis":"x2","yaxis":"y2","line":{"color":"rgba(128,128,128,0.35)","width":1.0,"dash":"dot"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4389,0.8207,-0.9874,-2.4029,0.5186,-1.321,0.6483,-0.9133,-0.6913,1.6337,1.1178,1.6704,0.0693,2.3483,-2.2213,1.412,-0.3144,-1.8265],"y":[0.4569,1.7955,-0.4703,-1.9948,-0.4981,-1.5083,0.9069,-0.533,0.485,1.3151,1.0477,0.3361,-0.2286,0.3473,-1.1583,1.0292,-0.419,-0.9094],"xaxis":"x2","yaxis":"y2","marker":{"size":8,"color":"rgba(128,128,128,0.75)","symbol":"circle-open","line":{"width":1.5,"color":"rgba(128,128,128,0.85)"}},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.5131,1.3963,-0.8955,-2.5739,0.1245,-1.6061,0.8656,-0.8738,-0.249,1.7309,1.2529,1.3016,-0.0586,1.7718,-2.0611,1.4461,-0.4101,-1.6748],"y":[0.3473,0.945,-0.6061,-1.7421,0.0843,-1.087,0.5858,-0.5914,-0.1685,1.1715,0.848,0.8809,-0.0396,1.1992,-1.395,0.9787,-0.2776,-1.1335],"xaxis":"x2","yaxis":"y2","marker":{"size":8,"color":"#1f4ed8"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[-1.9876,1.9876],"y":[-1.3452,1.3452],"xaxis":"x2","yaxis":"y2","line":{"color":"#2ca02c","width":2.0},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":460,"margin":{"l":46,"r":24,"t":48,"b":64},"xaxis":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₁","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.0,0.44],"anchor":"y","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1},"yaxis":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₂","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.0,0.88],"anchor":"x","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1,"scaleanchor":"x","scaleratio":1,"constrain":"domain"},"xaxis2":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₁","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.56,1.0],"anchor":"y2","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1},"yaxis2":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"domain":[0.0,0.88],"anchor":"x2","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1,"scaleanchor":"x2","scaleratio":1,"constrain":"domain"},"annotations":[{"x":0.22,"y":1.04,"xref":"paper","yref":"paper","text":"Data with PCs","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":13}},{"x":0.78,"y":1.04,"xref":"paper","yref":"paper","text":"Reconstruction from PC1","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":13}},{"x":2.0704,"y":1.4013,"xref":"x","yref":"y","text":"PC1","showarrow":false,"xanchor":"left","font":{"color":"#2ca02c","size":13}},{"x":-1.093,"y":1.6149,"xref":"x","yref":"y","text":"PC2","showarrow":false,"xanchor":"right","yanchor":"bottom","font":{"color":"#2ca02c","size":12}}]}}
+{"data":[{"type":"scatter","mode":"lines","x":[0.4389,0.5131,null,0.8207,1.3963,null,-0.9874,-0.8955,null,-2.4029,-2.5739,null,0.5186,0.1245,null,-1.321,-1.6061,null,0.6483,0.8656,null,-0.9133,-0.8738,null,-0.6913,-0.249,null,1.6337,1.7309,null,1.1178,1.2529,null,1.6704,1.3016,null,0.0693,-0.0586,null,2.3483,1.7718,null,-2.2213,-2.0611,null,1.412,1.4461,null,-0.3144,-0.4101,null,-1.8265,-1.6748,null],"y":[0.4569,0.3473,null,1.7955,0.945,null,-0.4703,-0.6061,null,-1.9948,-1.7421,null,-0.4981,0.0843,null,-1.5083,-1.087,null,0.9069,0.5858,null,-0.533,-0.5914,null,0.485,-0.1685,null,1.3151,1.1715,null,1.0477,0.848,null,0.3361,0.8809,null,-0.2286,-0.0396,null,0.3473,1.1992,null,-1.1583,-1.395,null,1.0292,0.9787,null,-0.419,-0.2776,null,-0.9094,-1.1335,null],"xaxis":"x","yaxis":"y","line":{"color":"rgba(128,128,128,0.45)","width":1.0,"dash":"dot"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4389,0.8207,-0.9874,-2.4029,0.5186,-1.321,0.6483,-0.9133,-0.6913,1.6337,1.1178,1.6704,0.0693,2.3483,-2.2213,1.412,-0.3144,-1.8265],"y":[0.4569,1.7955,-0.4703,-1.9948,-0.4981,-1.5083,0.9069,-0.533,0.485,1.3151,1.0477,0.3361,-0.2286,0.3473,-1.1583,1.0292,-0.419,-0.9094],"xaxis":"x","yaxis":"y","marker":{"size":8,"color":"#1f4ed8","symbol":"circle-open","line":{"width":1.8,"color":"#1f4ed8"}},"name":"original data","hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.4389,0.5131,null,0.8207,1.3963,null,-0.9874,-0.8955,null,-2.4029,-2.5739,null,0.5186,0.1245,null,-1.321,-1.6061,null,0.6483,0.8656,null,-0.9133,-0.8738,null,-0.6913,-0.249,null,1.6337,1.7309,null,1.1178,1.2529,null,1.6704,1.3016,null,0.0693,-0.0586,null,2.3483,1.7718,null,-2.2213,-2.0611,null,1.412,1.4461,null,-0.3144,-0.4101,null,-1.8265,-1.6748,null],"y":[0.4569,0.3473,null,1.7955,0.945,null,-0.4703,-0.6061,null,-1.9948,-1.7421,null,-0.4981,0.0843,null,-1.5083,-1.087,null,0.9069,0.5858,null,-0.533,-0.5914,null,0.485,-0.1685,null,1.3151,1.1715,null,1.0477,0.848,null,0.3361,0.8809,null,-0.2286,-0.0396,null,0.3473,1.1992,null,-1.1583,-1.395,null,1.0292,0.9787,null,-0.419,-0.2776,null,-0.9094,-1.1335,null],"xaxis":"x2","yaxis":"y2","line":{"color":"rgba(128,128,128,0.35)","width":1.0,"dash":"dot"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4389,0.8207,-0.9874,-2.4029,0.5186,-1.321,0.6483,-0.9133,-0.6913,1.6337,1.1178,1.6704,0.0693,2.3483,-2.2213,1.412,-0.3144,-1.8265],"y":[0.4569,1.7955,-0.4703,-1.9948,-0.4981,-1.5083,0.9069,-0.533,0.485,1.3151,1.0477,0.3361,-0.2286,0.3473,-1.1583,1.0292,-0.419,-0.9094],"xaxis":"x2","yaxis":"y2","marker":{"size":8,"color":"rgba(128,128,128,0.75)","symbol":"circle-open","line":{"width":1.5,"color":"rgba(128,128,128,0.85)"}},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.5131,1.3963,-0.8955,-2.5739,0.1245,-1.6061,0.8656,-0.8738,-0.249,1.7309,1.2529,1.3016,-0.0586,1.7718,-2.0611,1.4461,-0.4101,-1.6748],"y":[0.3473,0.945,-0.6061,-1.7421,0.0843,-1.087,0.5858,-0.5914,-0.1685,1.1715,0.848,0.8809,-0.0396,1.1992,-1.395,0.9787,-0.2776,-1.1335],"xaxis":"x2","yaxis":"y2","marker":{"size":8,"color":"#1f4ed8"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[-2.75,2.75],"y":[-1.8615,1.8615],"xaxis":"x2","yaxis":"y2","line":{"color":"#2ca02c","width":2.0},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":460,"margin":{"l":46,"r":24,"t":48,"b":64},"xaxis":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₁","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.0,0.44],"anchor":"y","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1},"yaxis":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₂","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.0,0.88],"anchor":"x","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1,"scaleanchor":"x","scaleratio":1,"constrain":"domain"},"xaxis2":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"title":{"text":"x₁","font":{"color":"__FG__","size":13},"standoff":8},"domain":[0.56,1.0],"anchor":"y2","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1},"yaxis2":{"showgrid":false,"zeroline":true,"showline":true,"mirror":true,"linecolor":"__FG__","linewidth":1.3,"ticks":"outside","ticklen":4,"tickcolor":"__FG__","tickwidth":1.1,"tickfont":{"color":"__FG__","size":12},"domain":[0.0,0.88],"anchor":"x2","range":[-3.3,3.3],"zerolinecolor":"rgba(128,128,128,0.45)","zerolinewidth":1,"scaleanchor":"x2","scaleratio":1,"constrain":"domain"},"annotations":[{"x":0.22,"y":1.04,"xref":"paper","yref":"paper","text":"Data with PCs","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":13}},{"x":0.78,"y":1.04,"xref":"paper","yref":"paper","text":"Reconstruction from PC1","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":13}},{"x":2.45,"y":1.95,"xref":"x","yref":"y","text":"PC1","showarrow":false,"xanchor":"left","font":{"color":"#2ca02c","size":13},"yanchor":"bottom"},{"x":-1.12,"y":1.62,"xref":"x","yref":"y","text":"PC2","showarrow":false,"xanchor":"right","yanchor":"bottom","font":{"color":"#2ca02c","size":12}},{"x":2.75,"y":1.8615,"xref":"x","yref":"y","ax":0,"ay":0,"axref":"x","ayref":"y","showarrow":true,"arrowhead":2,"arrowsize":1.3,"arrowwidth":3.0,"arrowcolor":"#2ca02c","text":""},{"x":-0.9529,"y":1.4079,"xref":"x","yref":"y","ax":0,"ay":0,"axref":"x","ayref":"y","showarrow":true,"arrowhead":2,"arrowsize":1.15,"arrowwidth":2.5,"arrowcolor":"#2ca02c","text":""},{"x":-2.75,"y":-1.8615,"xref":"x","yref":"y","ax":0,"ay":0,"axref":"x","ayref":"y","showarrow":true,"arrowhead":2,"arrowsize":1.3,"arrowwidth":3.0,"arrowcolor":"#2ca02c","text":""},{"x":0.9529,"y":-1.4079,"xref":"x","yref":"y","ax":0,"ay":0,"axref":"x","ayref":"y","showarrow":true,"arrowhead":2,"arrowsize":1.15,"arrowwidth":2.5,"arrowcolor":"#2ca02c","text":""}]}}
 ```
 
 The left panel shows mean-centered data with the two principal components and
@@ -623,7 +623,7 @@ and discards the variance along PC2.
    $$
    S = \frac{1}{N-1}\sum_{n=1}^{N}(x_n - \bar{x})(x_n - \bar{x})^\top .
    $$
-3. Calculate the eigenvalues and eigenvectors of $S$.
+3. Calculate the eigenvalues and eigenvectors of $S$. When we compute eigenvalues and eigenvectors, we actually obtaining exactly the PC, because eigenvectors represent direction while eigenvalues how much the data spread along that direction.
 4. The eigenvector $e_1$ with the largest eigenvalue $\lambda_1$ is the first
    principal component; the eigenvector $e_k$ with the $k$-th largest
    eigenvalue $\lambda_k$ is the $k$-th principal component.
@@ -713,7 +713,7 @@ we have only one training set: where do multiple models come from?
 
 1. Generate $B$ **bootstrap samples** of the training data by random sampling
    **with replacement** (each sample has the same size as the original data
-   set, and some points appear multiple times while others are omitted).
+   set, and some points appear multiple times while others are omitted). Note that number of $N$ and features always the same.
 2. Train a classifier or regression function on each bootstrap sample.
 3. Combine the predictions:
    - **classification:** majority vote over the classification results;
@@ -727,10 +727,7 @@ works particularly well with decision trees.
 variance. Bagging decreases the variance due to averaging, so it typically
 helps when applied to an overfitted base model with high dependency on the
 training data. It does not help much when there is high bias, because a model
-that is robust to changes in the training data is not made much better by
-averaging. (In practice the bootstrap models are correlated, so the reduction
-is smaller than the independent-copies formula suggests, but it is still
-substantial for unstable base learners.)
+that is robust to changes in the training data is already stable.
 
 ### Boosting
 
@@ -776,6 +773,14 @@ $$
 w_{r+1}(i) \leftarrow w_r(i)\,\beta_r^{\,1-\mathbf{1}[y_r(\mathbf{x}_i)\ne t_i]}.
 $$
 
+Here $\beta_r = \epsilon_r / (1 - \epsilon_r)$ is an error-based factor for round
+$r$. When the weak learner is better than chance, $0 < \epsilon_r < 0.5$, so
+$0 < \beta_r < 1$. A smaller weighted error gives a smaller $\beta_r$, which
+gives the learner a larger vote weight $\log(1/\beta_r)$ in the final
+prediction. In the weight update, correctly classified examples are multiplied
+by $\beta_r < 1$, so their weight decreases; after normalization, misclassified
+examples gain relative weight and the next learner focuses on them.
+
 ```pseudocode
 \begin{algorithm}
 \caption{AdaBoost for classification}
@@ -804,6 +809,11 @@ $$
 \end{algorithmic}
 \end{algorithm}
 ```
+
+The last line is a weighted majority vote: for each candidate class $t$, add the
+vote weight $\log(1/\beta_r)$ of every weak learner whose prediction equals $t$,
+then choose the class with the highest total. Here $t$ is a candidate class, not
+the true training label $t_i$.
 
 Key points of the algorithm:
 
@@ -841,6 +851,13 @@ cluster, though it can fluctuate in the early rounds.
 
 ### Bagging vs boosting
 
+- **Starting point and training:** Bagging starts from an overfitting,
+  high-variance model and trains copies independently on different bootstrap
+  samples. Boosting starts from weak learners and trains models one after
+  another.
+- **Parallel vs sequential:** Bagging models are trained independently, so they
+  can run in parallel. Boosting is sequential because each new model must know
+  where the previous model is weak and focus on those mistakes.
 - **Bagging reduces variance**; **boosting reduces bias**.
 - Bagging does not work so well with stable models; boosting might still help.
 - Boosting might hurt performance on **noisy** data sets; bagging does not
@@ -849,8 +866,6 @@ cluster, though it can fluctuate in the early rounds.
   than bagging, but it is also more common for boosting to hurt performance.
 - The weights in AdaBoost grow exponentially, which makes it sensitive to
   outliers and noise.
-- Bagging is easier to parallelize because the models are trained
-  independently; boosting is sequential.
 
 ## Reference
 
