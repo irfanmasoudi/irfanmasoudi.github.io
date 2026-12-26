@@ -530,12 +530,14 @@ at some $\lambda > 0$ and lie below the least-squares MSE: a small increase in
 bias buys a much larger decrease in variance. The right panel shows the same
 comparison with the x-axis given by the relative length of the coefficient
 vector,
+
 $$
 \frac{\lVert \hat{w}_\lambda^R \rVert_2}{\lVert \hat{w} \rVert_2}.
 $$
+
 Values near $1$ correspond to least squares, and values near $0$ correspond to
 heavy shrinkage. So, Ridge regression improves on OLS because it reduces model variance, giving a
-better bias-variance trade-off. 
+better bias-variance trade-off.
 
 #### Comparing the lasso and ridge regression
 
