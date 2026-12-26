@@ -29,7 +29,7 @@ _styles: |
 This note covers the theoretical bridge between a learning algorithm and
 generalization: why no learner is universally best, how the expected error
 decomposes into bias and variance, and the main tools used to manage that
-trade-off — feature selection, regularization (ridge and lasso), dimension
+trade-off, feature selection, regularization (ridge and lasso), dimension
 reduction (PCA), and model ensembles (bagging and boosting).
 
 ## “No Free Lunch” theorems
