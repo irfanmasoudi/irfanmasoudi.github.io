@@ -348,11 +348,9 @@ this property.
 
 ### Example: three instances shattered
 
-The slides show three non-collinear instances being labeled in every possible
-way by a linear boundary. For three non-collinear points there are $2^3=8$
-possible labelings (dichotomies), and all of them can be separated by a line. If the three points are collinear, however, the alternating labeling
-$+ - +$ cannot be separated by a line (the slides mark this with a red cross),
-so collinear triplets are not shattered.
+The slides show three instances being labeled in every possible
+way by a linear boundary. For three points there are $2^3=8$
+possible labelings (dichotomies), and all of them can be separated by a line. If the three points cannot be separated by a line then it is not shattered.
 
 ```plotly
 {"data":[{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[3.336,3.336],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4375,1.365,0.7875],"y":[3.138,2.907,2.3625],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[2.0,3.75],"y":[2.904991,2.462874],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[2.4375,3.365,2.7875],"y":[3.138,2.907,2.3625],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[4.641694,5.384525],"y":[3.6,1.95],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[4.4375,5.365,4.7875],"y":[3.138,2.907,2.3625],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[6.0,7.51375],"y":[2.17275,3.6],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[6.4375,7.365,6.7875],"y":[3.138,2.907,2.3625],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.0,1.51375],"y":[0.22275,1.65],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4375,1.365,0.7875],"y":[1.188,0.957,0.4125],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[2.641694,3.384525],"y":[1.65,0.0],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[2.4375,3.365,2.7875],"y":[1.188,0.957,0.4125],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[4.0,5.75],"y":[0.954991,0.512874],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[4.4375,5.365,4.7875],"y":[1.188,0.957,0.4125],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[6.0,7.75],"y":[0.2145,0.2145],"line":{"color":"#d62728","width":2.2},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[6.4375,7.365,6.7875],"y":[1.188,0.957,0.4125],"marker":{"size":7,"color":"__FG__"},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":390,"margin":{"l":24,"r":24,"t":42,"b":18},"xaxis":{"visible":false,"range":[-0.08,7.83],"fixedrange":true},"yaxis":{"visible":false,"range":[-0.12,3.82],"fixedrange":true},"shapes":[{"type":"rect","xref":"x","yref":"y","x0":0.0,"y0":1.95,"x1":1.75,"y1":3.6,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":2.0,"y0":1.95,"x1":3.75,"y1":3.6,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":4.0,"y0":1.95,"x1":5.75,"y1":3.6,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":6.0,"y0":1.95,"x1":7.75,"y1":3.6,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":0.0,"y0":0.0,"x1":1.75,"y1":1.65,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":2.0,"y0":0.0,"x1":3.75,"y1":1.65,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":4.0,"y0":0.0,"x1":5.75,"y1":1.65,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":6.0,"y0":0.0,"x1":7.75,"y1":1.65,"line":{"color":"__FG__","width":1.2},"fillcolor":"rgba(0,0,0,0)"}],"annotations":[{"x":0.4375,"y":3.408,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.365,"y":3.177,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.7875,"y":2.6325,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.875,"y":3.73,"xref":"x","yref":"y","text":"−−−","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":2.4375,"y":3.408,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.365,"y":3.177,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":2.7875,"y":2.6325,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":2.875,"y":3.73,"xref":"x","yref":"y","text":"−−+","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":4.4375,"y":3.408,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":5.365,"y":3.177,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":4.7875,"y":2.6325,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":4.875,"y":3.73,"xref":"x","yref":"y","text":"−+−","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":6.4375,"y":3.408,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":7.365,"y":3.177,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":6.7875,"y":2.6325,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":6.875,"y":3.73,"xref":"x","yref":"y","text":"−++","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":0.4375,"y":1.458,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.365,"y":1.227,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.7875,"y":0.6825,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.875,"y":1.78,"xref":"x","yref":"y","text":"+−−","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":2.4375,"y":1.458,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.365,"y":1.227,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":2.7875,"y":0.6825,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":2.875,"y":1.78,"xref":"x","yref":"y","text":"+−+","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":4.4375,"y":1.458,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":5.365,"y":1.227,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":4.7875,"y":0.6825,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":4.875,"y":1.78,"xref":"x","yref":"y","text":"++−","showarrow":false,"font":{"color":"__FG__","size":12}},{"x":6.4375,"y":1.458,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":7.365,"y":1.227,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":6.7875,"y":0.6825,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":6.875,"y":1.78,"xref":"x","yref":"y","text":"+++","showarrow":false,"font":{"color":"__FG__","size":12}}]}}
@@ -363,26 +361,30 @@ panel's title lists the labels of the top-left, right, and bottom points in
 that order. Hence linear half-spaces in two dimensions can shatter a set of
 three points in general position, so their VC dimension is at least $3$.
 
-### Example: four instances and the XOR configuration
+```plotly
+{"data":[{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[0.0,1.65],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[1.65,0.0],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.475,0.875,1.275],"y":[0.545,0.825,1.105],"marker":{"size":8,"color":"__FG__"},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":340,"margin":{"l":24,"r":24,"t":62,"b":22},"xaxis":{"visible":false,"range":[-0.1,1.85],"fixedrange":true},"yaxis":{"visible":false,"range":[-0.1,1.95],"fixedrange":true},"shapes":[{"type":"rect","xref":"x","yref":"y","x0":0.0,"y0":0.0,"x1":1.75,"y1":1.65,"line":{"color":"__FG__","width":1.3},"fillcolor":"rgba(0,0,0,0)"}],"annotations":[{"x":0.565,"y":0.705,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.965,"y":0.985,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.365,"y":1.265,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.5,"y":1.1,"xref":"paper","yref":"paper","text":"Collinear points:<br>+ − + not separable","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":12}}]}}
+```
+
+In this case, points are not shattered: the labeling $+ - +$ cannot be
+separated by a line.
+
+### Example: four instances
 
 Consider four points in a roughly square XOR arrangement:
 opposite corners are positive, the other opposite corners are negative. No
 single straight line can separate the two positive points from the two
-negative points. The slides also show a collinear $+ - +$ triplet marked in the
-same way.
+negative points.
 
 ```plotly
-{"data":[{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[0.0,1.65],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[1.65,0.0],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.385,0.875,1.365],"y":[1.287,0.825,0.363],"marker":{"size":8,"color":"__FG__"},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[2.55,4.3],"y":[0.0,1.65],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[2.55,4.3],"y":[1.65,0.0],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[2.9875,3.81,3.075,3.8625],"y":[1.155,1.254,0.396,0.528],"marker":{"size":8,"color":"__FG__"},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":440,"margin":{"l":24,"r":24,"t":62,"b":22},"xaxis":{"visible":false,"range":[-0.1,4.4],"fixedrange":true},"yaxis":{"visible":false,"range":[-0.1,1.95],"fixedrange":true},"shapes":[{"type":"rect","xref":"x","yref":"y","x0":0.0,"y0":0.0,"x1":1.75,"y1":1.65,"line":{"color":"__FG__","width":1.3},"fillcolor":"rgba(0,0,0,0)"},{"type":"rect","xref":"x","yref":"y","x0":2.55,"y0":0.0,"x1":4.3,"y1":1.65,"line":{"color":"__FG__","width":1.3},"fillcolor":"rgba(0,0,0,0)"}],"annotations":[{"x":0.475,"y":1.447,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.965,"y":0.985,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.455,"y":0.523,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.0675,"y":1.315,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.89,"y":1.414,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.155,"y":0.556,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":3.9425,"y":0.688,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.21,"y":1.1,"xref":"paper","yref":"paper","text":"Collinear points:<br>+ − + not separable","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":12}},{"x":0.76,"y":1.1,"xref":"paper","yref":"paper","text":"XOR points:<br>not separable by one line","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":12}}]}}
+{"data":[{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[0.0,1.65],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"lines","x":[0.0,1.75],"y":[1.65,0.0],"line":{"color":"rgba(214,39,40,0.55)","width":2.4},"hoverinfo":"skip","showlegend":false},{"type":"scatter","mode":"markers","x":[0.4375,1.26,0.525,1.3125],"y":[1.155,1.254,0.396,0.528],"marker":{"size":8,"color":"__FG__"},"hoverinfo":"skip","showlegend":false}],"layout":{"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)","font":{"color":"__FG__","size":13},"hovermode":"closest","hoverlabel":{"bgcolor":"#ffffff","font":{"color":"#111111"}},"height":340,"margin":{"l":24,"r":24,"t":62,"b":22},"xaxis":{"visible":false,"range":[-0.1,1.85],"fixedrange":true},"yaxis":{"visible":false,"range":[-0.1,1.95],"fixedrange":true},"shapes":[{"type":"rect","xref":"x","yref":"y","x0":0.0,"y0":0.0,"x1":1.75,"y1":1.65,"line":{"color":"__FG__","width":1.3},"fillcolor":"rgba(0,0,0,0)"}],"annotations":[{"x":0.5175,"y":1.315,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.34,"y":1.414,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.605,"y":0.556,"xref":"x","yref":"y","text":"−","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":1.3925,"y":0.688,"xref":"x","yref":"y","text":"+","showarrow":false,"font":{"color":"__FG__","size":13}},{"x":0.5,"y":1.1,"xref":"paper","yref":"paper","text":"XOR points:<br>not separable by one line","showarrow":false,"xanchor":"center","font":{"color":"__FG__","size":12}}]}}
 ```
 
-The red crosses on the slides mean that the labeling is **not linearly
-separable**, not that the crossing lines are decision boundaries. Therefore
-these four points are not shattered by linear half-spaces in two dimensions:
-the VC dimension of linear decision surfaces in 2D is exactly $3$. Richer
-hypothesis classes (for example, quadratic boundaries) can realize the XOR
-dichotomy, but that is a different hypothesis space. Moreover, realizing one
-dichotomy is not the same as shattering: shattering requires realizing all
-$2^4=16$ labelings of the four points.
+Note that the VC dimension is a **maximum**, not a minimum: it requires **some**
+set of size $d$ to be shattered, not every set of that size. For example, in 2D
+linear classifiers, three points that do not lie on one straight line are
+shattered, while three points on one straight line with labels $+ - +$ are not.
+Since we cannot shatter 4 points (the XOR example), the largest shattered set
+still has size 3, so $VC(H)=3$.
 
 ### VC dimension of linear decision surfaces
 
@@ -395,11 +397,9 @@ maximum number of points it can shatter. But in general it can be completely
 different:
 
 - There are models where the number of parameters is infinite while the VC
-  dimension is finite (the slides cite SVMs as an example; note that the slide
-  later lists the Gaussian-kernel SVM as having infinite VC dimension, so the
-  precise model and kernel matter).
+  dimension is finite (e.g., SVM).
 - There can also be a hypothesis space with one parameter and infinite VC
-  dimension. For example (not from the slides), on $x>0$ the family
+  dimension. For example, on $x>0$ the family
   $\operatorname{sign}(\sin(\theta x))$ with $\theta>0$ can shatter
   arbitrarily many points by varying the frequency $\theta$.
 
@@ -407,9 +407,11 @@ different:
 
 - **Linear classifier:** an affine linear classifier in $\mathbb{R}^M$ has
   $VC(H) = M+1$ ($M$ features plus a constant term).
-- **Neural networks:** $VC(H)$ is related to the number of parameters (the
-  slide gives $VC(H) =$ number of parameters). Local minima mean neural
-  networks will probably not find the best parameters.
+- **Neural networks:** $VC(H)=$ number of parameters: more weights mean more
+  flexible functions and higher capacity. Training uses gradient descent on a
+  non-convex loss, which can get stuck in a local minimum
+  instead of the global minimum, so the network will
+  probably not find the best parameters.
 - **1-nearest neighbor:** $VC(H)=\infty$.
 - **SVM with Gaussian kernel:** $VC(H)=\infty$.
 
@@ -460,7 +462,7 @@ model class.
 
 ### VC dimension properties
 
-> **Theorem (VC bound for finite hypothesis spaces).** The VC dimension of a finite hypothesis space $\lvert H\rvert<\infty$ is
+> **Theorem.** The VC dimension of a finite hypothesis space $\lvert H\rvert<\infty$ is
 > bounded from above:
 >
 > $$
@@ -472,14 +474,11 @@ has $2^d$ possible labelings. Each labeling must be realized by at least one
 hypothesis in $H$, so $\lvert H\rvert\ge 2^d$. Taking logarithms gives
 $d\le\log_2(\lvert H\rvert)$.
 
-> **Theorem (Infinite VC dimension).** A concept class $C$ with $VC(C)=\infty$ is not PAC-learnable.
+> **Theorem.** A concept class $C$ with $VC(C)=\infty$ is not PAC-learnable.
 
-Intuitively, if $C$ can shatter arbitrarily large finite sets, then for any
-finite training sample there exist concepts in $C$ that agree with any desired
-labels, so no finite number of samples can guarantee a small true error. Finite
-VC dimension is the key capacity condition for distribution-free
-generalization; in the realizable binary setting it is also sufficient for
-(non-efficient) PAC learnability.
+Intuitively, if $C$ can shatter arbitrarily large finite sets, then no finite
+number of samples can guarantee a small true error; therefore, $C$ is not
+PAC-learnable.
 
 ## Reference
 
